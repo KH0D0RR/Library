@@ -80,4 +80,4 @@ Choose an option: 3
 
 ## Author
 
-Your Name - Your University, Course Name
+Khodor Al Zein - Lebanese International University, CSCI300
